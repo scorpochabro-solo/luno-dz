@@ -1,7 +1,9 @@
 # Wellness LUNO · Дзержинск
 
-[Открыть промосайт](https://scorpochabro-solo.github.io/luno-dz/) · [SPA-ритуалы](https://scorpochabro-solo.github.io/luno-dz/#rituals)
+[Открыть промосайт](https://scorpochabro-solo.github.io/luno-dz/) · [SPA-ритуалы](https://scorpochabro-solo.github.io/luno-dz/#rituals) · [Специалисты](https://scorpochabro-solo.github.io/luno-dz/#experts)
 
 Демонстрационная сборка для GitHub Pages. В проекте шесть секций, интерактивная 3D-модель, четыре варианта SPA-ритуалов, каталог и страницы специалистов.
+
+Фотографии семи специалистов взяты с [сайта Wellness LUNO](https://dz.domluno.ru/specialisty/). На главной крупный портрет меняется при наведении и при переходе между именами с клавиатуры. На телефонах фотографии видны в списке команды.
 
 Для записи посетитель переходит на [сайт клиники](https://dz.domluno.ru/zapis/). Демонстрационная версия не запрашивает имя или телефон и не передаёт заявки.
